@@ -1,0 +1,62 @@
+{
+  "evaluation_model_trained_through": "2026-06-W4",
+  "deployment_model_trained_through": "2026-12-W4",
+  "test_rows": 360,
+  "latest_rows": 15,
+  "features": 11,
+  "evaluation_base_change": -1.2086578414212301,
+  "deployment_base_change": 0.4084512816975727,
+  "test_max_abs_reconstruction_error": 2.842170943040401e-14,
+  "latest_max_abs_reconstruction_error": 2.842170943040401e-14,
+  "phase3_prediction_checks": {
+    "test_predictions.csv": "matched",
+    "latest_forecasts.csv": "matched"
+  },
+  "price_change_dependence": {
+    "negative_recent_change": {
+      "n": 168,
+      "mean_shap": -4.2279471933618495
+    },
+    "positive_recent_change": {
+      "n": 192,
+      "mean_shap": 4.47098439925856
+    },
+    "zero_recent_change": {
+      "n": 0,
+      "mean_shap": null
+    }
+  },
+  "largest_test_error": {
+    "period": "2026-07-W1",
+    "target_period": "2026-07-W2",
+    "vegetable": "Green Chillies",
+    "current_price": 1118.52,
+    "shap_base_change": -1.2086578414212301,
+    "predicted_change": -16.732255814072285,
+    "forecast_lkr_per_kg": 1101.7877441859277,
+    "reconstruction_error": 1.7763568394002505e-14,
+    "actual_price": 1429.31,
+    "absolute_error": 327.5222558140722,
+    "shap_vegetable": -0.2940488373657153,
+    "shap_current_price": -4.538122424518968,
+    "shap_lag_1": -5.166966880004083,
+    "shap_lag_2": -5.769419923397062,
+    "shap_lag_3": -7.636610123737841,
+    "shap_rolling_mean_4": -9.313293594661785,
+    "shap_rolling_std_4": 2.695799031001369,
+    "shap_price_change_pct": 16.807351090512537,
+    "shap_target_month_sin": -2.0777706904287925,
+    "shap_target_month_cos": 0.48757556614343367,
+    "shap_target_week_of_month": -0.7180911861941319
+  },
+  "versions": {
+    "catboost": "1.2.8",
+    "shap": "0.50.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "model_sha256": {
+    "catboost_evaluation_model.pkl": "cbe735359b0a4838b8c0dd3c9e6c2d4b26f72a0ef7bb718b250e8d1eb3472c52",
+    "catboost_model.pkl": "bdf9add4d18b1694b12b209ed0450ee97ec652a694e8b614327c9c00c1296cc5"
+  }
+}
