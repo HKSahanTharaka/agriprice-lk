@@ -1,0 +1,4 @@
+fold,train_start,train_end,train_periods,validation_start,validation_end,validation_periods
+1,2024-02-W1,2024-12-W4,44,2025-01-W1,2025-04-W4,16
+2,2024-02-W1,2025-04-W4,60,2025-05-W1,2025-08-W4,16
+3,2024-02-W1,2025-08-W4,76,2025-09-W1,2025-12-W4,16

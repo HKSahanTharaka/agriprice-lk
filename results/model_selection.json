@@ -1,0 +1,25 @@
+{
+  "criterion": "validation MAE",
+  "selected_model": "CatBoost Change",
+  "selected_catboost": "CatBoost Change",
+  "parameters": {
+    "Persistence": {},
+    "Linear Regression": {},
+    "Random Forest": {
+      "max_depth": 5,
+      "min_samples_leaf": 2
+    },
+    "CatBoost Direct": {
+      "depth": 3,
+      "iterations": 350,
+      "l2_leaf_reg": 10,
+      "learning_rate": 0.08
+    },
+    "CatBoost Change": {
+      "depth": 5,
+      "iterations": 150,
+      "l2_leaf_reg": 10,
+      "learning_rate": 0.03
+    }
+  }
+}

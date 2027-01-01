@@ -1,0 +1,107 @@
+{
+  "data_sha256": "5da1ab344bcefe89301a1d211ea7ab7b71f75bb4ef86eb7384df61c3ed13b5ed",
+  "selection_metric": "validation MAE",
+  "selected_model": "CatBoost Change",
+  "selected_catboost": "CatBoost Change",
+  "cv_candidates": {
+    "Persistence": 1,
+    "Linear Regression": 1,
+    "Random Forest": 6,
+    "CatBoost Direct": 16,
+    "CatBoost Change": 16
+  },
+  "validation": [
+    {
+      "model": "CatBoost Change",
+      "MAE": 36.17463533751338,
+      "MSE": 5266.392886429231,
+      "RMSE": 72.56991722765868,
+      "R2": 0.8497777301176013,
+      "MAPE_pct": 7.0381648302515405
+    },
+    {
+      "model": "Persistence",
+      "MAE": 37.68355555555555,
+      "MSE": 6044.986535,
+      "RMSE": 77.74951147756492,
+      "R2": 0.8275685809472622,
+      "MAPE_pct": 7.178538575991228
+    },
+    {
+      "model": "CatBoost Direct",
+      "MAE": 38.047552796759305,
+      "MSE": 3682.2727102804465,
+      "RMSE": 60.68173292087534,
+      "R2": 0.8949642807148406,
+      "MAPE_pct": 7.571827740166863
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 38.1079189659259,
+      "MSE": 5788.950933493135,
+      "RMSE": 76.08515580251601,
+      "R2": 0.8348719193153847,
+      "MAPE_pct": 7.637092983649328
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 38.55768680069267,
+      "MSE": 4366.053924419116,
+      "RMSE": 66.07612219568514,
+      "R2": 0.8754596276617904,
+      "MAPE_pct": 7.5467789117276185
+    }
+  ],
+  "test": [
+    {
+      "model": "Persistence",
+      "MAE": 30.396277777777776,
+      "MSE": 3376.168558888889,
+      "RMSE": 58.104806676288746,
+      "R2": 0.9418534379494273,
+      "MAPE_pct": 4.814537727403539
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 34.94947337985315,
+      "MSE": 3476.1871128195,
+      "RMSE": 58.95919871249524,
+      "R2": 0.9401308536202111,
+      "MAPE_pct": 5.586557498560596
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 33.10408200347544,
+      "MSE": 3351.6967052666496,
+      "RMSE": 57.89383995959026,
+      "R2": 0.9422749080657199,
+      "MAPE_pct": 5.318211590431871
+    },
+    {
+      "model": "CatBoost Direct",
+      "MAE": 36.06636721415768,
+      "MSE": 3488.5048614863185,
+      "RMSE": 59.0635662780899,
+      "R2": 0.9399187093730605,
+      "MAPE_pct": 5.9225480078325745
+    },
+    {
+      "model": "CatBoost Change",
+      "MAE": 29.632133149123664,
+      "MSE": 2940.63199075343,
+      "RMSE": 54.22759436627656,
+      "R2": 0.9493545308725593,
+      "MAPE_pct": 4.778081590742467
+    }
+  ],
+  "versions": {
+    "python": "3.13.17",
+    "catboost": "1.2.8",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "seed": 42,
+  "evaluation_training_through": "2026-06-W4",
+  "deployment_training_through": "2026-12-W4"
+}
