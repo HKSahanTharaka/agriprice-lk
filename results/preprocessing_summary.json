@@ -1,0 +1,43 @@
+{
+  "original_rows": 2145,
+  "recovered_rows": 15,
+  "clean_rows": 2160,
+  "periods": 144,
+  "vegetables": 15,
+  "supervised_rows": 2100,
+  "latest_forecast_rows": 15,
+  "splits": {
+    "test": {
+      "rows": 360,
+      "periods": 24,
+      "first_target": "2026-07-W1",
+      "last_target": "2026-12-W4"
+    },
+    "train": {
+      "rows": 1380,
+      "periods": 92,
+      "first_target": "2024-02-W1",
+      "last_target": "2025-12-W4"
+    },
+    "validation": {
+      "rows": 360,
+      "periods": 24,
+      "first_target": "2026-01-W1",
+      "last_target": "2026-06-W4"
+    }
+  },
+  "features": [
+    "vegetable",
+    "current_price",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "rolling_mean_4",
+    "rolling_std_4",
+    "price_change_pct",
+    "target_month_sin",
+    "target_month_cos",
+    "target_week_of_month"
+  ],
+  "target": "next_period_price"
+}
